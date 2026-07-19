@@ -1,0 +1,30 @@
+{
+  "name": "Código SAMA",
+  "short_name": "SAMA",
+  "description": "Sistema de Alerta Médica ante posible ACV. Proyecto académico de estudiantes de Medicina de la Universidad Indoamérica, sede Ambato.",
+  "lang": "es-EC",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F5FA",
+  "theme_color": "#42106F",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "orientation": "any",
+  "categories": [
+    "medical",
+    "health",
+    "education"
+  ]
+}
